@@ -19,7 +19,7 @@ export function Greeting() {
                   {/* Inner Frame */}
                   <div className="w-full h-full border-2 border-white/10 flex flex-col justify-between p-4 rounded-sm">
                     <div className="text-[4rem] text-[#74a4d4]/20 font-heading leading-none">"</div>
-                    <div className="self-end text-[#74a4d4]/40 italic text-sm font-script tracking-wider">
+                    <div className="self-end text-[#74a4d4]/50 italic text-base font-heading tracking-wider">
                       ~ {CONFIG.senderName}
                     </div>
                   </div>

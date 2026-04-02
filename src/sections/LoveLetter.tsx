@@ -57,8 +57,8 @@ export function LoveLetter() {
           {CONFIG.loveLetter.finalParagraph && (
             <ScrollReveal variant="fade-up" delay={700}>
               <div className="mt-20 text-center px-4">
-                 <p
-                  className="text-[#74a4d4] text-[1.4rem] sm:text-[1.6rem] leading-[1.8] italic font-script text-script-shadow"
+                <p
+                  className="text-[#74a4d4] text-[1.5rem] sm:text-[1.8rem] leading-[1.8] font-heading italic text-script-shadow"
                 >
                   "{CONFIG.loveLetter.finalParagraph}"
                 </p>
